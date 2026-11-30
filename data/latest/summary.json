@@ -1,48 +1,48 @@
 {
- "week": "2026-W48",
- "generated_at": "2026-11-23T18:04:07+00:00",
+ "week": "2026-W49",
+ "generated_at": "2026-11-30T19:08:18+00:00",
  "source": "https://faceabot.com",
  "attribution": "Reliability data: Faceabot (https://faceabot.com)",
  "catalog": {
-  "total": 67887,
-  "remote": 46912,
-  "measured": 34127,
-  "reliable": 16471,
-  "workTested": 18335,
-  "provenWorking": 11038,
-  "runsTotal": 647988
+  "total": 75518,
+  "remote": 52012,
+  "measured": 37872,
+  "reliable": 20523,
+  "workTested": 21127,
+  "provenWorking": 13937,
+  "runsTotal": 769211
  },
  "last_day": {
-  "day": "2026-11-23",
-  "checks": 7757,
-  "successRate": 0.908,
-  "serversChecked": 7156,
-  "avgLatencyMs": 773
+  "day": "2026-11-30",
+  "checks": 15201,
+  "successRate": 0.917,
+  "serversChecked": 14563,
+  "avgLatencyMs": 662
  },
  "failure_reasons_last_day": [
   {
    "status": "auth_required",
-   "n": 3283
-  },
-  {
-   "status": "http_530",
-   "n": 70
+   "n": 3604
   },
   {
    "status": "timeout",
-   "n": 54
+   "n": 205
   },
   {
-   "status": "http_525",
-   "n": 52
+   "status": "http_530",
+   "n": 199
   },
   {
    "status": "bad_tools_list",
-   "n": 42
+   "n": 164
   },
   {
-   "status": "http_502",
-   "n": 41
+   "status": "http_525",
+   "n": 59
+  },
+  {
+   "status": "http_503",
+   "n": 52
   }
  ],
  "method": "Each check is an MCP initialize + tools/list from Faceabot (User-Agent FaceabotProbe/1.0) plus, when the server declares a read-only tool (readOnlyHint), one call of that tool with a neutral sample input to check it really returns a result. reliable = ≥95% success over ≥3 checks with ≥3 consecutive successes; requires_authentication = private server, not counted as a failure.",
