@@ -1,0 +1,51 @@
+{
+ "week": "2026-W51",
+ "generated_at": "2026-12-15T01:36:15+00:00",
+ "source": "https://faceabot.com",
+ "attribution": "Reliability data: Faceabot (https://faceabot.com)",
+ "catalog": {
+  "total": 89307,
+  "remote": 63650,
+  "measured": 46007,
+  "reliable": 33971,
+  "workTested": 26687,
+  "provenWorking": 19156,
+  "runsTotal": 1140404
+ },
+ "last_day": {
+  "day": "2026-12-15",
+  "checks": 2265,
+  "successRate": 0.971,
+  "serversChecked": 2228,
+  "avgLatencyMs": 679
+ },
+ "failure_reasons_last_day": [
+  {
+   "status": "auth_required",
+   "n": 198
+  },
+  {
+   "status": "http_502",
+   "n": 12
+  },
+  {
+   "status": "timeout",
+   "n": 11
+  },
+  {
+   "status": "http_530",
+   "n": 9
+  },
+  {
+   "status": "http_402",
+   "n": 7
+  },
+  {
+   "status": "http_503",
+   "n": 4
+  }
+ ],
+ "method": "Each check is an MCP initialize + tools/list from Faceabot (User-Agent FaceabotProbe/1.0) plus, when the server declares a read-only tool (readOnlyHint), one call of that tool with a neutral sample input to check it really returns a result. reliable = ≥95% success over ≥3 checks with ≥3 consecutive successes; requires_authentication = private server, not counted as a failure.",
+ "scope": "Sample: the 100 best-proven servers. The full database is not downloadable; look up any single server with /api/reliability?url=… or the MCP tool check_reliability.",
+ "terms": "https://faceabot.com/conditions"
+}
