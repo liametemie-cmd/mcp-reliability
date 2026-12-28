@@ -2,22 +2,22 @@
 
 **Which public MCP servers actually work?** Every day, [Faceabot](https://faceabot.com) connects to thousands of public MCP (Model Context Protocol) servers like an AI agent would, and records whether they answer, list their tools and complete a real read-only task. This repository publishes, every Monday, the **100 best-proven servers** and the global figures.
 
-**This week (2026-W52, generated 2026-12-22):** 51,350 public MCP servers measured out of 98,458 in the catalog; **39,276 proven reliable**; 22,248 completed a real task; 1,516,098 checks in total. On 2026-12-22 (UTC day in progress): 17,611 checks, 98 % success, average answer time 667 ms.
+**This week (2026-W53, generated 2026-12-28):** 56,018 public MCP servers measured out of 105,102 in the catalog; **42,534 proven reliable**; 25,158 completed a real task; 1,877,253 checks in total. On 2026-12-28 (UTC day in progress): 38,020 checks, 96 % success, average answer time 661 ms.
 
 ### Top 10 this week
 
 | # | Server | Reliability | Real task | Latency |
 |---|---|---|---|---|
-| 1 | [com.faceabot/no-transit](https://faceabot.com/tools/com.faceabot/no-transit) | 100 % over 1441 checks | proven_working | — ms |
-| 2 | [com.faceabot/transit-norway](https://faceabot.com/tools/com.faceabot/transit-norway) | 100 % over 1441 checks | proven_working | — ms |
-| 3 | [com.faceabot/news](https://faceabot.com/tools/com.faceabot/news) | 100 % over 1429 checks | proven_working | — ms |
-| 4 | [com.faceabot/translate](https://faceabot.com/tools/com.faceabot/translate) | 100 % over 1422 checks | proven_working | — ms |
-| 5 | [com.faceabot/web-reader](https://faceabot.com/tools/com.faceabot/web-reader) | 100 % over 1416 checks | proven_working | — ms |
-| 6 | [com.faceabot/youtube](https://faceabot.com/tools/com.faceabot/youtube) | 100 % over 1403 checks | proven_working | 28 ms |
-| 7 | [com.faceabot/places](https://faceabot.com/tools/com.faceabot/places) | 100 % over 1374 checks | proven_working | — ms |
-| 8 | [com.faceabot/geocode](https://faceabot.com/tools/com.faceabot/geocode) | 100 % over 1372 checks | proven_working | — ms |
-| 9 | [com.faceabot/weather](https://faceabot.com/tools/com.faceabot/weather) | 100 % over 1360 checks | proven_working | — ms |
-| 10 | [com.faceabot/world-time](https://faceabot.com/tools/com.faceabot/world-time) | 100 % over 1346 checks | proven_working | — ms |
+| 1 | [com.faceabot/no-transit](https://faceabot.com/tools/com.faceabot/no-transit) | 100 % over 1586 checks | proven_working | — ms |
+| 2 | [com.faceabot/transit-norway](https://faceabot.com/tools/com.faceabot/transit-norway) | 100 % over 1586 checks | proven_working | — ms |
+| 3 | [com.faceabot/wikipedia](https://faceabot.com/tools/com.faceabot/wikipedia) | 100 % over 1575 checks | proven_working | — ms |
+| 4 | [com.faceabot/news](https://faceabot.com/tools/com.faceabot/news) | 100 % over 1574 checks | proven_working | — ms |
+| 5 | [com.faceabot/translate](https://faceabot.com/tools/com.faceabot/translate) | 100 % over 1567 checks | proven_working | — ms |
+| 6 | [com.faceabot/web-reader](https://faceabot.com/tools/com.faceabot/web-reader) | 100 % over 1561 checks | proven_working | — ms |
+| 7 | [com.faceabot/youtube](https://faceabot.com/tools/com.faceabot/youtube) | 100 % over 1547 checks | proven_working | 55 ms |
+| 8 | [com.faceabot/places](https://faceabot.com/tools/com.faceabot/places) | 100 % over 1519 checks | proven_working | — ms |
+| 9 | [com.faceabot/geocode](https://faceabot.com/tools/com.faceabot/geocode) | 100 % over 1517 checks | proven_working | — ms |
+| 10 | [com.faceabot/weather](https://faceabot.com/tools/com.faceabot/weather) | 100 % over 1505 checks | proven_working | — ms |
 
 Full list: [`data/latest/top100.csv`](data/latest/top100.csv)
 
